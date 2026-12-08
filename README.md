@@ -3,8 +3,6 @@
 - 🔭 I’m currently working as an Software Engineer, Infrastructure at [Schrödinger](https://schrodinger.com).
 - 🌱 At present, I'm engaged in the design and deployment of scalable infrastructure on Google Cloud Platform, utilizing Terraform and Kubernetes to effectively manage resources and applications.
 - 📚 Caught between the pages — follow my reading journey on [Goodreads](https://www.goodreads.com/user/show/177871383-gagan-talreja).
-- ✍️ You can read my articles on [Substack](https://gagantalreja.substack.com/).
-- 📫 You can find me on [Instagram](https://www.instagram.com/gagantalreja/), [X](https://twitter.com/gagan_talreja) and [LinkedIn](https://www.linkedin.com/in/gagantalreja/)
 
 ### Languages and Tools
 
@@ -25,6 +23,7 @@
 #### Connect to me at
 
 - [LinkedIn](https://www.linkedin.com/in/gagantalreja/)
+- [Substack](https://gagantalreja.substack.com/)
 
 
 #### 📈 Contribution Graph
