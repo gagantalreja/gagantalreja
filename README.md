@@ -22,12 +22,18 @@
 ![Flask](https://img.shields.io/badge/-Flask-blue?style=flat-square&logo=flask)
 ![Java](https://img.shields.io/badge/-java-E34A86?style=flat-square&logo=java)
 
+#### Connect to me at
+
+- [LinkedIn](https://www.linkedin.com/in/gagantalreja/)
 
 
-### My Github Stats
-
-<p align = "center">
-  <img align="left" alt="gagan's Github Stats" src="https://github-readme-stats.vercel.app/api?username=gagantalreja&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" />
-</p>
+#### 📈 Contribution Graph
+![𝚐𝚒𝚝𝚑𝚞𝚋 𝚐𝚛𝚊𝚙𝚑](https://github-readme-activity-graph.vercel.app/graph?username=gagantalreja&theme=react-dark&hide_border=true&area=true)
 
 
+#### 📅 Productivity Stats
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gagantalreja&theme=github_dark)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gagantalreja&theme=github_dark)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gagantalreja&theme=github_dark)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gagantalreja&theme=github_dark&utcOffset=5)
